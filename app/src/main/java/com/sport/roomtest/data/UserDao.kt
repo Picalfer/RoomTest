@@ -24,4 +24,7 @@ interface UserDao {
 
     @Query("SELECT * from users WHERE id = :id")
     fun getUser(id: Int): Flow<User>
+
+    @Query("DELETE from users")
+    fun deleteAll()
 }

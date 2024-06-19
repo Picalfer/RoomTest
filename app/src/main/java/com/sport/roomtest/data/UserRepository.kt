@@ -13,4 +13,6 @@ interface UserRepository {
     fun getAllUsersStream(): Flow<List<User>>
 
     fun getUserStream(id: Int): Flow<User>
+
+    fun deleteAll()
 }

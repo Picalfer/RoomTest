@@ -24,4 +24,7 @@ class OfflineUserRepository(private val userDao: UserDao) : UserRepository {
         return userDao.getUser(id)
     }
 
+    override fun deleteAll() {
+        userDao.deleteAll()
+    }
 }
